@@ -1,0 +1,13 @@
+.env
+.vscode
+
+*.pyc
+.DSs_Store
+__pyache__/
+
+venv/
+
+.streamlit/
+
+
+dist/
